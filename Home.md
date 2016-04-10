@@ -2,7 +2,7 @@
 
 Este estándar sera utilizado para los códigos que sean generados durante la realización de este proyecto .
 
-----------
+
 
 [TOC]
 
@@ -102,7 +102,7 @@ Explicación breve de lo que hace el codigo.
 ```
 // Comentarios cortos y terminaran con punto.
 ``` 
--------------
+
 
 > 
 > ###**Notas**
@@ -121,6 +121,5 @@ Explicación breve de lo que hace el codigo.
     * [Invalido]
     * [Duplicado]    
         
-_____________________
 
 
