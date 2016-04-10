@@ -4,7 +4,7 @@ Este estándar sera utilizado para los códigos que sean generados durante la re
 
 
 
-[TOC]
+`[TOC]`
 
 ## *Nombres de Variables*
 
