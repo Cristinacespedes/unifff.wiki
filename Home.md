@@ -2,9 +2,36 @@
 
 Este estándar sera utilizado para los códigos que sean generados durante la realización de este proyecto .
 
+Table of Contents
+-----------------
+1. [Installation](#installation)
+1. [Configuration](#configuration)
 
+Installation
+------------
 
-`[TOC]`
+Just clone the repo and install the necessary node modules:
+
+```shell
+$ git clone https://github.com/quentinneyraud/mailing-starter-kit.git
+$ cd mailing-starter-kit
+$ npm install                   # Install Node modules
+```
+
+Configuration
+-------------
+
+All configuration files are in config folder
+
+##### email
+
+- Subjects and lists of emails indexed by languages
+
+##### emailService
+
+- Configuration used by Email API
+- `debugEmail` to test email sending
+
 
 ## *Nombres de Variables*
 
