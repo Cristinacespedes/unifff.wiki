@@ -4,7 +4,7 @@ Este estándar sera utilizado para los códigos que sean generados durante la re
 
 Tabla de contenidos
 -----------------
-1. [Instalacion](#instalacion)
+1. [Instalación](#instalación)
 1. [Configuration](#configuration)
 1. [Nombres de Variables](#nombres de variables)
 
@@ -33,8 +33,8 @@ All configuration files are in config folder
 - Configuration used by Email API
 - `debugEmail` to test email sending
 
-*Nombres de Variables*
-----------------------
+Nombres de Variables
+------------
 
 Clases: PalabrasCapitalizadas, la primera letra debe ir en mayúscula.
 ```sh
