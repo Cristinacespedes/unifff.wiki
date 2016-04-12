@@ -7,6 +7,7 @@ Tabla de contenidos
 1. [Instalación](#instalación)
 1. [Configuration](#configuration)
 1. [Nombres de Variables](#nombres de variables)
+1. [Indentacion](#Indentacion)
 
 Instalacion
 ------------
@@ -23,15 +24,6 @@ Configuration
 -------------
 
 All configuration files are in config folder
-
-##### email
-
-- Subjects and lists of emails indexed by languages
-
-##### emailService
-
-- Configuration used by Email API
-- `debugEmail` to test email sending
 
 Nombres de Variables
 ------------
@@ -82,7 +74,8 @@ if (something) {
 }
 ```
 
-## *Identación*
+Indentacion
+------------
 
 Se debe identar con 4 espacios.
 
