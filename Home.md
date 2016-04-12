@@ -6,6 +6,7 @@ Tabla de contenidos
 -----------------
 1. [Installation](#installation)
 1. [Configuration](#configuration)
+1. [Nombres de Variables](#nombres de variables)
 
 Installation
 ------------
