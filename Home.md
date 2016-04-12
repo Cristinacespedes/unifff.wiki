@@ -2,7 +2,7 @@
 
 Este estándar sera utilizado para los códigos que sean generados durante la realización de este proyecto .
 
-Table of Contents
+Tabla de contenidos
 -----------------
 1. [Installation](#installation)
 1. [Configuration](#configuration)
