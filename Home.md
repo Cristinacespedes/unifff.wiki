@@ -33,8 +33,8 @@ All configuration files are in config folder
 - Configuration used by Email API
 - `debugEmail` to test email sending
 
-
-## *Nombres de Variables*
+*Nombres de Variables*
+----------------------
 
 Clases: PalabrasCapitalizadas, la primera letra debe ir en mayúscula.
 ```sh
