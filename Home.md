@@ -4,11 +4,11 @@ Este estándar sera utilizado para los códigos que sean generados durante la re
 
 Tabla de contenidos
 -----------------
-1. [Installation](#installation)
+1. [Instalacion](#instalacion)
 1. [Configuration](#configuration)
 1. [Nombres de Variables](#nombres de variables)
 
-Installation
+Instalacion
 ------------
 
 Just clone the repo and install the necessary node modules:
