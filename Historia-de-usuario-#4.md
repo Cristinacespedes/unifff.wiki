@@ -1,7 +1,7 @@
 ###  HISTORIA DE USUARIO 4
 
-| ITEM        |  INFORMACIÓN           | 
-| ------------- |:-------------:| 
+| ITEM        |  INFORMACIÓN           |      |
+| ------------- |:-------------:| -------------- |
 | **Nombre** | Extracción de información | Numero : 3 |
 | **Usuario** | Desarrollo de software  | Iteración asignada : 3|
 | **Prioridad en desarrollo**|  Alta  |     |   
